@@ -21,7 +21,7 @@ Venku je našeptávač adres a čeština pro Word. Na dalších pěti věcech d�
 
 Začnete ve formuláři psát adresu a on vám ji doplní i s městem a PSČ. Za tohle se platí i kolem 5 000 Kč ročně, výpočet je v návodu. Napsal jsem si to sám a vy si to stáhnete zadarmo. Umí české i slovenské adresy a pozná překlep v e-mailu.
 
-Potřebujete k tomu web a vlastní server. Když vám web dělá někdo jiný, pošlete mu [tenhle odkaz](https://github.com/MikeJeGit/naseptavac-adres), návod je na stránce. Stahuje se zeleným tlačítkem Code a pak Download ZIP.
+Nechcete nic instalovat? [Vyzkoušejte si ho hned](https://github.com/MikeJeGit/naseptavac-adres#vyzkoušejte-hned-bez-instalace), stačí vložit do stránky jeden řádek a poběží přes náš server. Je to na zkoušku a pro malé weby, na ostrý provoz potřebujete vlastní server. Když vám web dělá někdo jiný, pošlete mu [tenhle odkaz](https://github.com/MikeJeGit/naseptavac-adres), návod je na stránce. Stahuje se zeleným tlačítkem Code a pak Download ZIP.
 
 ![Do políčka Adresa se píše „vaclavske nam“, formulář nabídne adresy, po výběru doplní město a PSČ. U e-mailu jan@gamil.cz nabídne opravu na jan@gmail.com.](obrazky/naseptavac-adres.gif)
 
@@ -82,7 +82,7 @@ The address autocomplete and Czech for Word are out. We're working on five more.
 
 Start typing an address into a form and it fills in the rest, city and postcode included. That can cost around CZK 5,000 a year, the README shows the sum. I wrote my own and you can download it for free. It knows Czech and Slovak addresses and catches typos in e-mails.
 
-You need a website and your own server. If somebody else runs your website, send them [this link](https://github.com/MikeJeGit/naseptavac-adres/blob/main/README.en.md). To download it, open the [project page](https://github.com/MikeJeGit/naseptavac-adres), click the green Code button and then Download ZIP.
+Don't want to install anything? [Try it right now](https://github.com/MikeJeGit/naseptavac-adres/blob/main/README.en.md#try-it-now-nothing-to-install): add one line to your page and it runs on our server. That is for trying it out and for small websites, for real use you need your own server. If somebody else runs your website, send them [this link](https://github.com/MikeJeGit/naseptavac-adres/blob/main/README.en.md). To download it, open the [project page](https://github.com/MikeJeGit/naseptavac-adres), click the green Code button and then Download ZIP.
 
 ![Typing "vaclavske nam" without accents brings up matching Czech addresses; picking one fills in the city and postcode. For the e-mail jan@gamil.cz the form suggests jan@gmail.com.](obrazky/naseptavac-adres-en.gif)
 
