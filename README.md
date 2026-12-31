@@ -16,7 +16,7 @@ Venku je 3D mapa Prahy, našeptávač adres a čeština pro Word. Na dalších v
 
 **Praha ve 3D, dům po domu. Zdarma, bez účtu a jede i bez internetu.**
 
-Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho počítače. Zatím je venku střed města a program pro Mac, Windows a další části Prahy připravujeme. Když najdete chybu, zakroužkujete ji přímo v mapě a pošlete nám ji.
+Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho počítače. Program je pro Mac i Windows. Zatím je venku střed města, další části Prahy připravujeme. Když najdete chybu, zakroužkujete ji přímo v mapě a pošlete nám ji.
 
 Mapou to nekončí. Plánuju z ní vyvíjet pár počítačových her, takže každá opravená chyba pomůže i jim.
 
@@ -89,7 +89,7 @@ The 3D map of Prague, the address autocomplete and Czech for Word are out. More 
 
 **Prague in 3D, house by house. Free, no account, and it works offline.**
 
-Download a neighbourhood, open it in your browser and the map runs from your own computer. For now it covers the city centre and the program is for Mac. Windows and more parts of Prague are coming. If you find an error, circle it right in the map and send it to us.
+Download a neighbourhood, open it in your browser and the map runs from your own computer. The program is for Mac and Windows. For now it covers the city centre, more parts of Prague are coming. If you find an error, circle it right in the map and send it to us.
 
 It doesn't end with the map. I plan to build a few computer games on it, so every error you help us fix helps them too.
 
