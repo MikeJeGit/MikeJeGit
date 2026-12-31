@@ -4,7 +4,7 @@
 
 Jsem Mike Oganesjan z [DETEKTIVNÍ PARTY](https://detektivniparta.cz). Když mě nějaký program nebo služba sere, napíšu si vlastní. Tady je dávám ven zadarmo, třeba ty původní serou i vás.
 
-První je venku našeptávač adres. Na dalších šesti věcech děláme.
+Venku je našeptávač adres a čeština pro Word. Na dalších pěti věcech děláme.
 
 [English below](#hi-im-mike)
 
@@ -25,14 +25,28 @@ Potřebujete k tomu web a vlastní server. Když vám web dělá někdo jiný, p
 
 ![Do políčka Adresa se píše „vaclavske nam“, formulář nabídne adresy, po výběru doplní město a PSČ. U e-mailu jan@gamil.cz nabídne opravu na jan@gmail.com.](obrazky/naseptavac-adres.gif)
 
+### [Čeština pro Word](https://github.com/MikeJeGit/docx-cestina)
+
+<!-- HVEZDY odznak cs docx-cestina -->
+<!-- /HVEZDY -->
+
+<a href="https://github.com/MikeJeGit/docx-cestina"><img src="obrazky/docx-cestina.png" width="480" alt="docx čeština: word si myslí, že píšu anglicky"></a>
+
+**Otevřená alternativa k ruční opravě jazyka a číslování ve Wordu: češtinu i číslování spraví jedním příkazem.**
+
+Vyrobíte dokument přes AI, otevřete ho a Word podtrhá celý text, protože si myslí, že je anglicky. Tohle ho přepne do češtiny a z ručně napsaných „1.“, „2.“ udělá opravdové číslování. Dostanete opravenou kopii, původní soubor zůstane.
+
+Na Macu to zvládnete i bez programování: stáhnete ZIP a do okna Terminálu přetáhnete dokument. [Návod je na stránce](https://github.com/MikeJeGit/docx-cestina#spuštění-na-macu-když-neprogramujete).
+
+![Vlevo dokument podtržený červeně s ručními čísly, vpravo tentýž dokument bez podtržení a s číslováním 1 až 6.](obrazky/docx-cestina.gif)
+
 ## Ve vývoji
 
-Tyhle čtyři zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Odkazy sem přidám, až půjdou stáhnout.
+Tyhle tři zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Odkazy sem přidám, až půjdou stáhnout.
 
 - **Hlídač soudů** hlídá soudní jednání, insolvence a změny ve firmách a termíny vám dá do kalendáře. Alternativa k aplikaci Soudní spisy.
 - **Datovka Light** je pro lidi, kteří mají hodně datových schránek nebo velký archiv zpráv. Na Macu je ukáže všechny v jednom seznamu, hledá i uvnitř příloh a hlídá lhůty. Umí číst databázové soubory Datovky od CZ.NIC a nic v nich nemění, takže můžete používat obě vedle sebe. Alternativa k Datovce od CZ.NIC.
 - **Skloňování jmen** dá české jméno do všech sedmi pádů i do oslovení, bez internetu. Alternativa ke službě sklonovani-jmen.cz.
-- **Čeština pro Word** přepne dokument do češtiny, aby ho Word celý nepodtrhal, a z ručně psaných čísel udělá opravdové číslování. Alternativa k ruční opravě ve Wordu.
 
 Další dvě věci zatím termín nemají:
 
@@ -53,7 +67,7 @@ Hodí se vám našeptávač? Dejte mu hvězdičku, tlačítko Star je nahoře na
 
 I'm Mike Oganesjan from [DETEKTIVNÍ PARTA](https://detektivniparta.cz). When a program or a service pisses me off, I write my own. I put them here for free, in case the originals piss you off too.
 
-The address autocomplete is out first. We're working on six more.
+The address autocomplete and Czech for Word are out. We're working on five more.
 
 ## Ready to download
 
@@ -72,14 +86,28 @@ You need a website and your own server. If somebody else runs your website, send
 
 ![Typing "vaclavske nam" without accents brings up matching Czech addresses; picking one fills in the city and postcode. For the e-mail jan@gamil.cz the form suggests jan@gmail.com.](obrazky/naseptavac-adres-en.gif)
 
+### [Czech for Word](https://github.com/MikeJeGit/docx-cestina#english-summary)
+
+<!-- HVEZDY odznak en docx-cestina -->
+<!-- /HVEZDY -->
+
+<a href="https://github.com/MikeJeGit/docx-cestina#english-summary"><img src="obrazky/docx-cestina-en.png" width="480" alt="Czech for DOCX: Word thinks I'm writing English"></a>
+
+**An open alternative to fixing the language and numbering by hand in Word: one command takes care of both.**
+
+You make a Czech document with AI, open it, and Word underlines all of it because it thinks it is English. This marks it as Czech and turns hand-typed "1.", "2." into real numbering. You get a fixed copy and the original stays as it was.
+
+On a Mac you don't need to write code: download the ZIP and drag your document into the Terminal window. [The steps are on the page](https://github.com/MikeJeGit/docx-cestina#english-summary).
+
+![On the left, a document underlined in red with hand-typed numbers; on the right, the same document without underlines, numbered 1 to 6.](obrazky/docx-cestina-en.gif)
+
 ## In development
 
-We will publish these four within the next 14 days, by 14 January 2027. I'll add the links once you can download them. All of them are made for Czechia.
+We will publish these three within the next 14 days, by 14 January 2027. I'll add the links once you can download them. All of them are made for Czechia.
 
 - **Court watcher** follows court hearings, insolvencies and company changes and puts the dates in your calendar. An alternative to the Czech app Soudní spisy.
 - **Datovka Light** is for people with many Czech data boxes or a large message archive. It shows them all on a Mac in one list, searches inside attachments and tracks deadlines. It reads the database files of CZ.NIC's Datovka without changing them, so you can use both side by side. An alternative to Datovka by CZ.NIC.
 - **Name declension** puts a Czech name into all seven cases and into a greeting, offline. An alternative to the sklonovani-jmen.cz service.
-- **Czech for Word** marks a document as Czech so Word stops underlining all of it, and turns hand-typed numbers into real numbering. An alternative to fixing it by hand in Word.
 
 Two more things have no date yet:
 
