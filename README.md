@@ -48,9 +48,10 @@ Tyhle tři zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Od
 - **Datovka Light** je pro lidi, kteří mají hodně datových schránek nebo velký archiv zpráv. Na Macu je ukáže všechny v jednom seznamu, hledá i uvnitř příloh a hlídá lhůty. Umí číst databázové soubory Datovky od CZ.NIC a nic v nich nemění, takže můžete používat obě vedle sebe. Alternativa k Datovce od CZ.NIC.
 - **Skloňování jmen** dá české jméno do všech sedmi pádů i do oslovení, bez internetu. Alternativa ke službě sklonovani-jmen.cz.
 
-Další dvě věci zatím termín nemají:
+Jako další vyjde **3D mapa Prahy**, právě ji dokončujeme. Ukáže Prahu ve 3D dům po domu. Stáhnete si čtvrť, kterou chcete, a mapa pak jede z vašeho počítače i bez internetu. Odkaz sem dám hned, jak bude venku.
 
-- **3D mapa Prahy** ukáže Prahu ve 3D dům po domu. Stáhnete si čtvrť, kterou chcete, a mapa pak jede z vašeho počítače i bez internetu. Odkaz sem dám, až bude venku.
+Bez termínu je zatím jedna věc:
+
 - **Web [DETEKTIVNÍ PARTY](https://detektivniparta.cz)** i s mapou kriminality. Zveřejníme ho tak, aby mohl kdokoli dopisovat a přidávat, třeba nové dezinformátory :) Každý návrh se zdrojem před zveřejněním zkontrolujeme.
 
 ## Ozvěte se
@@ -109,9 +110,10 @@ We will publish these three within the next 14 days, by 14 January 2027. I'll ad
 - **Datovka Light** is for people with many Czech data boxes or a large message archive. It shows them all on a Mac in one list, searches inside attachments and tracks deadlines. It reads the database files of CZ.NIC's Datovka without changing them, so you can use both side by side. An alternative to Datovka by CZ.NIC.
 - **Name declension** puts a Czech name into all seven cases and into a greeting, offline. An alternative to the sklonovani-jmen.cz service.
 
-Two more things have no date yet:
+Next up is the **3D map of Prague**, we're finishing it right now. It shows Prague in 3D, house by house. You download the neighbourhood you want and the map then runs from your own computer, even offline. I'll add the link as soon as it's out.
 
-- **3D map of Prague** shows Prague in 3D, house by house. You download the neighbourhood you want and the map then runs from your own computer, even offline. I'll add the link once it's out.
+One thing has no date yet:
+
 - **The [DETEKTIVNÍ PARTA](https://detektivniparta.cz) website**, crime map included. We'll publish it so that anyone can add and edit, new disinformation spreaders for example :) We check every suggestion and its source before it goes live.
 
 ## Get in touch
