@@ -4,7 +4,7 @@
 
 Jsem Mike Oganesjan z [DETEKTIVNÍ PARTY](https://detektivniparta.cz). Když mě nějaký program nebo služba sere, napíšu si vlastní. Tady je dávám ven zadarmo, třeba ty původní serou i vás.
 
-Venku je 3D mapa Prahy, našeptávač adres a čeština pro Word. Na dalších věcech děláme.
+Venku je 3D mapa Prahy, skloňování jmen, našeptávač adres a čeština pro Word. Na dalších věcech děláme.
 
 [English below](#hi-im-mike)
 
@@ -21,6 +21,21 @@ Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho 
 Mapou to nekončí. Plánuju z ní vyvíjet pár počítačových her, takže každá opravená chyba pomůže i jim.
 
 <sub>Data mapy © IPR Praha a ČÚZK, CC BY 4.0, upraveno. Všechny zdroje jsou na stránce mapy.</sub>
+
+### [Skloňování jmen](https://github.com/MikeJeGit/sedm-padu)
+
+<!-- HVEZDY odznak cs sedm-padu -->
+<!-- /HVEZDY -->
+
+<a href="https://github.com/MikeJeGit/sedm-padu"><img src="obrazky/sedm-padu.png" width="480" alt="sedm pádů: vážený pane Cimbále"></a>
+
+**Otevřená alternativa ke službě sklonovani-jmen.cz: běží u vás bez internetu, zdarma bez denního limitu a umí i tvar pro celou rodinu.**
+
+„Vážený pane Novák“ a člověk hned pozná, že mu píše stroj. Tohle dá jméno do všech sedmi pádů a udělá z něj oslovení: „Vážený pane Nováku.“ Když nejde poznat, jestli je Nikola muž, nebo žena, dostanete radši „Dobrý den“ než nesmysl.
+
+Na Macu to zvládnete i bez programování: stáhnete ZIP, do okna Terminálu přetáhnete jeden soubor a píšete jména. [Návod je na stránce](https://github.com/MikeJeGit/sedm-padu#spuštění-na-macu-když-neprogramujete).
+
+![V terminálu se zadá jméno Zdeněk Havránek, příkaz vypíše všech sedm pádů a druhý příkaz oslovení „Dobrý den, pane Havránku“.](obrazky/sedm-padu.gif)
 
 ### [Našeptávač adres](https://github.com/MikeJeGit/naseptavac-adres)
 
@@ -54,11 +69,10 @@ Na Macu to zvládnete i bez programování: stáhnete ZIP a do okna Terminálu p
 
 ## Ve vývoji
 
-Tyhle tři zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Odkazy sem přidám, až půjdou stáhnout.
+Tyhle dvě věci zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Odkazy sem přidám, až půjdou stáhnout.
 
 - **Hlídač soudů** hlídá soudní jednání, insolvence a změny ve firmách a termíny vám dá do kalendáře. Alternativa k aplikaci Soudní spisy.
 - **Datovka Light** je pro lidi, kteří mají hodně datových schránek nebo velký archiv zpráv. Na Macu je ukáže všechny v jednom seznamu, hledá i uvnitř příloh a hlídá lhůty. Umí číst databázové soubory Datovky od CZ.NIC a nic v nich nemění, takže můžete používat obě vedle sebe. Alternativa k Datovce od CZ.NIC.
-- **Skloňování jmen** dá české jméno do všech sedmi pádů i do oslovení, bez internetu. Alternativa ke službě sklonovani-jmen.cz.
 
 Bez termínu jsou zatím dvě věci:
 
@@ -79,7 +93,7 @@ Hodí se vám našeptávač? Dejte mu hvězdičku, tlačítko Star je nahoře na
 
 I'm Mike Oganesjan from [DETEKTIVNÍ PARTA](https://detektivniparta.cz). When a program or a service pisses me off, I write my own. I put them here for free, in case the originals piss you off too.
 
-The 3D map of Prague, the address autocomplete and Czech for Word are out. More is on the way.
+The 3D map of Prague, name declension, the address autocomplete and Czech for Word are out. More is on the way.
 
 ## Ready to download
 
@@ -94,6 +108,21 @@ Download a neighbourhood, open it in your browser and the map runs from your own
 It doesn't end with the map. I plan to build a few computer games on it, so every error you help us fix helps them too.
 
 <sub>Map data © IPR Praha and ČÚZK, CC BY 4.0, modified. All sources are listed on the map page.</sub>
+
+### [Name declension](https://github.com/MikeJeGit/sedm-padu#english)
+
+<!-- HVEZDY odznak en sedm-padu -->
+<!-- /HVEZDY -->
+
+<a href="https://github.com/MikeJeGit/sedm-padu#english"><img src="obrazky/sedm-padu-en.png" width="480" alt="seven cases: one wrong ending and it's a robot"></a>
+
+**An open alternative to the sklonovani-jmen.cz service: runs offline on your machine, free with no daily limit, and also knows the form for a whole family.**
+
+Czech names change their endings, and a greeting with the wrong one gives away the machine behind it. This puts a name into all seven cases and makes the greeting: "Vážený pane Nováku" (Dear Mr Novák). When there is no telling whether Nikola is a man or a woman, you get a neutral "Dobrý den" instead of nonsense.
+
+On a Mac you don't need to write code: download the ZIP, drag one file into the Terminal window and type names. [The steps are on the page](https://github.com/MikeJeGit/sedm-padu#english).
+
+![The name Zdeněk Havránek is typed into a terminal; one command prints all seven Czech cases, another prints the greeting "Dobrý den, pane Havránku".](obrazky/sedm-padu-en.gif)
 
 ### [Address autocomplete](https://github.com/MikeJeGit/naseptavac-adres/blob/main/README.en.md)
 
@@ -127,11 +156,10 @@ On a Mac you don't need to write code: download the ZIP and drag your document i
 
 ## In development
 
-We will publish these three within the next 14 days, by 14 January 2027. I'll add the links once you can download them. All of them are made for Czechia.
+We will publish these two within the next 14 days, by 14 January 2027. I'll add the links once you can download them. Both are made for Czechia.
 
 - **Court watcher** follows court hearings, insolvencies and company changes and puts the dates in your calendar. An alternative to the Czech app Soudní spisy.
 - **Datovka Light** is for people with many Czech data boxes or a large message archive. It shows them all on a Mac in one list, searches inside attachments and tracks deadlines. It reads the database files of CZ.NIC's Datovka without changing them, so you can use both side by side. An alternative to Datovka by CZ.NIC.
-- **Name declension** puts a Czech name into all seven cases and into a greeting, offline. An alternative to the sklonovani-jmen.cz service.
 
 Two things have no date yet:
 
