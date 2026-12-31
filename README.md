@@ -4,11 +4,23 @@
 
 Jsem Mike Oganesjan z [DETEKTIVNÍ PARTY](https://detektivniparta.cz). Když mě nějaký program nebo služba sere, napíšu si vlastní. Tady je dávám ven zadarmo, třeba ty původní serou i vás.
 
-Venku je našeptávač adres a čeština pro Word. Na dalších pěti věcech děláme.
+Venku je 3D mapa Prahy, našeptávač adres a čeština pro Word. Na dalších věcech děláme.
 
 [English below](#hi-im-mike)
 
 ## Hotovo a ke stažení
+
+### [3D mapa Prahy](https://github.com/MikeJeGit/3D-Mapa-Prahy)
+
+<a href="https://github.com/MikeJeGit/3D-Mapa-Prahy"><img src="obrazky/3d-mapa-prahy.jpg" width="640" alt="3D mapa Prahy: Karlův most, Malá Strana a Pražský hrad"></a>
+
+**Praha ve 3D, dům po domu. Zdarma, bez účtu a jede i bez internetu.**
+
+Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho počítače. Zatím je venku střed města a program pro Mac, Windows a další části Prahy připravujeme. Když najdete chybu, zakroužkujete ji přímo v mapě a pošlete nám ji.
+
+Mapou to nekončí. Plánuju z ní vyvíjet pár počítačových her, takže každá opravená chyba pomůže i jim.
+
+<sub>Data mapy © IPR Praha a ČÚZK, CC BY 4.0, upraveno. Všechny zdroje jsou na stránce mapy.</sub>
 
 ### [Našeptávač adres](https://github.com/MikeJeGit/naseptavac-adres)
 
@@ -48,10 +60,9 @@ Tyhle tři zveřejníme během následujících 14 dnů, tedy do 14. 1. 2027. Od
 - **Datovka Light** je pro lidi, kteří mají hodně datových schránek nebo velký archiv zpráv. Na Macu je ukáže všechny v jednom seznamu, hledá i uvnitř příloh a hlídá lhůty. Umí číst databázové soubory Datovky od CZ.NIC a nic v nich nemění, takže můžete používat obě vedle sebe. Alternativa k Datovce od CZ.NIC.
 - **Skloňování jmen** dá české jméno do všech sedmi pádů i do oslovení, bez internetu. Alternativa ke službě sklonovani-jmen.cz.
 
-Jako další vyjde **3D mapa Prahy**, právě ji dokončujeme. Ukáže Prahu ve 3D dům po domu. Stáhnete si čtvrť, kterou chcete, a mapa pak jede z vašeho počítače i bez internetu. Odkaz sem dám hned, jak bude venku.
+Bez termínu jsou zatím dvě věci:
 
-Bez termínu je zatím jedna věc:
-
+- **Počítačové hry z Prahy.** Pár jich plánuju postavit na 3D mapě Prahy, která už je venku.
 - **Web [DETEKTIVNÍ PARTY](https://detektivniparta.cz)** i s mapou kriminality. Zveřejníme ho tak, aby mohl kdokoli dopisovat a přidávat, třeba nové dezinformátory :) Každý návrh se zdrojem před zveřejněním zkontrolujeme.
 
 ## Ozvěte se
@@ -68,9 +79,21 @@ Hodí se vám našeptávač? Dejte mu hvězdičku, tlačítko Star je nahoře na
 
 I'm Mike Oganesjan from [DETEKTIVNÍ PARTA](https://detektivniparta.cz). When a program or a service pisses me off, I write my own. I put them here for free, in case the originals piss you off too.
 
-The address autocomplete and Czech for Word are out. We're working on five more.
+The 3D map of Prague, the address autocomplete and Czech for Word are out. More is on the way.
 
 ## Ready to download
+
+### [3D map of Prague](https://github.com/MikeJeGit/3D-Mapa-Prahy/blob/main/README.en.md)
+
+<a href="https://github.com/MikeJeGit/3D-Mapa-Prahy/blob/main/README.en.md"><img src="obrazky/3d-mapa-prahy.jpg" width="640" alt="3D map of Prague: Charles Bridge, Malá Strana and Prague Castle"></a>
+
+**Prague in 3D, house by house. Free, no account, and it works offline.**
+
+Download a neighbourhood, open it in your browser and the map runs from your own computer. For now it covers the city centre and the program is for Mac. Windows and more parts of Prague are coming. If you find an error, circle it right in the map and send it to us.
+
+It doesn't end with the map. I plan to build a few computer games on it, so every error you help us fix helps them too.
+
+<sub>Map data © IPR Praha and ČÚZK, CC BY 4.0, modified. All sources are listed on the map page.</sub>
 
 ### [Address autocomplete](https://github.com/MikeJeGit/naseptavac-adres/blob/main/README.en.md)
 
@@ -110,10 +133,9 @@ We will publish these three within the next 14 days, by 14 January 2027. I'll ad
 - **Datovka Light** is for people with many Czech data boxes or a large message archive. It shows them all on a Mac in one list, searches inside attachments and tracks deadlines. It reads the database files of CZ.NIC's Datovka without changing them, so you can use both side by side. An alternative to Datovka by CZ.NIC.
 - **Name declension** puts a Czech name into all seven cases and into a greeting, offline. An alternative to the sklonovani-jmen.cz service.
 
-Next up is the **3D map of Prague**, we're finishing it right now. It shows Prague in 3D, house by house. You download the neighbourhood you want and the map then runs from your own computer, even offline. I'll add the link as soon as it's out.
+Two things have no date yet:
 
-One thing has no date yet:
-
+- **Computer games set in Prague.** I plan to build a few of them on the 3D map, which is already out.
 - **The [DETEKTIVNÍ PARTA](https://detektivniparta.cz) website**, crime map included. We'll publish it so that anyone can add and edit, new disinformation spreaders for example :) We check every suggestion and its source before it goes live.
 
 ## Get in touch
