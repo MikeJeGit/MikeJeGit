@@ -16,7 +16,7 @@ Venku je 3D mapa Prahy, skloňování jmen, našeptávač adres a čeština pro 
 
 **Praha ve 3D, dům po domu. Zdarma, bez účtu a jede i bez internetu.**
 
-Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho počítače. Program je pro Mac i Windows. Zatím je venku střed města, další části Prahy připravujeme. Když najdete chybu, zakroužkujete ji přímo v mapě a pošlete nám ji.
+Stáhnete si čtvrť, otevřete ji v prohlížeči a mapa pak běží z vašeho počítače. Program je pro Mac i Windows. Venku je většina Prahy, 108 čtvrtí, a další přibývají. Když najdete chybu, zakroužkujete ji přímo v mapě a pošlete nám ji.
 
 Mapou to nekončí. Plánuju z ní vyvíjet pár počítačových her, takže každá opravená chyba pomůže i jim.
 
@@ -103,7 +103,7 @@ The 3D map of Prague, name declension, the address autocomplete and Czech for Wo
 
 **Prague in 3D, house by house. Free, no account, and it works offline.**
 
-Download a neighbourhood, open it in your browser and the map runs from your own computer. The program is for Mac and Windows. For now it covers the city centre, more parts of Prague are coming. If you find an error, circle it right in the map and send it to us.
+Download a neighbourhood, open it in your browser and the map runs from your own computer. The program is for Mac and Windows. Most of Prague is out, 108 neighbourhoods, and more are on the way. If you find an error, circle it right in the map and send it to us.
 
 It doesn't end with the map. I plan to build a few computer games on it, so every error you help us fix helps them too.
 
